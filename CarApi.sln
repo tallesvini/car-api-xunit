@@ -1,0 +1,33 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CarApi", "CarApi\CarApi.csproj", "{F49A5838-DE79-455C-AFF2-826F252FC50F}"
+EndProject
+
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CarApi.Tests", "CarApi.Tests\CarApi.Tests.csproj", "{4021E55E-6CBD-4444-A81A-42AC99DE1EFA}"
+EndProject
+
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F49A5838-DE79-455C-AFF2-826F252FC50F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F49A5838-DE79-455C-AFF2-826F252FC50F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F49A5838-DE79-455C-AFF2-826F252FC50F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F49A5838-DE79-455C-AFF2-826F252FC50F}.Release|Any CPU.Build.0 = Release|Any CPU
+
+		{4021E55E-6CBD-4444-A81A-42AC99DE1EFA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4021E55E-6CBD-4444-A81A-42AC99DE1EFA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4021E55E-6CBD-4444-A81A-42AC99DE1EFA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4021E55E-6CBD-4444-A81A-42AC99DE1EFA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
